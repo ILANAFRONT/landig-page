@@ -1,24 +1,26 @@
-  olha aqui * Reset básico */
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-  body {
-    font-family: Arial, sans-serif;
-    background-color: #f9f9f9;
-    color: #333;
-  }
+html, body {
+  height: 100%; /* garante que o body ocupe a tela toda */
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
 
-  /* Cabeçalho */
-  .cabecalho {
-    background-color: #00b6ff;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+/* Cabeçalho */
+.cabecalho {
+  background-color: #00b6ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .cabelaho-iamgem {
@@ -28,7 +30,6 @@
 .cabecalho-menu {
   display: flex;
   gap: 20px;
-  
 }
 
 .cabecalho-menu-item {
@@ -36,10 +37,10 @@
   cursor: pointer;
 }
 
-/* Tooltip ao passar o mouse */
+/* Tooltip */
 .cabecalho-menu-item::after {
   content: attr(data-tooltip);
-  white-space: pre-line; /* permite \A virar quebra de linha */
+  white-space: pre-line;
   position: absolute;
   top: 120%;
   left: 50%;
@@ -57,14 +58,13 @@
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
 
-/* Exibir tooltip quando passa o mouse */
 .cabecalho-menu-item:hover::after {
   opacity: 1;
 }
 
-
 /* Seção principal */
 .principal {
+  flex: 1; /* ocupa o espaço disponível, empurrando o footer pra baixo */
   padding: 40px 20px;
 }
 
@@ -75,6 +75,7 @@
   justify-content: space-between;
   gap: 40px;
   flex-wrap: wrap;
+  text-align: center;
 }
 
 .conteudo-pricipal-escrito {
@@ -111,7 +112,6 @@
 .conteudo-pricipal-imagen {
   width: 200px;
   height: 200px;
-
 }
 
 /* Seção funcionalidades */
@@ -140,6 +140,5 @@
   color: #110101;
   text-align: center;
   padding: 15px;
-  margin-top: 40px;
+  margin-top: auto; 
 }
-
