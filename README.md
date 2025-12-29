@@ -1,5 +1,7 @@
 # landig-page
 # 🌐 Landing Page
+![Preview da Landing Page](preview/preview.png)
+
 
 Landing page simples desenvolvida com HTML, CSS e JavaScript.
 
